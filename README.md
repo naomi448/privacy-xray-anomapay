@@ -1,5 +1,8 @@
 # Privacy X-Ray for AnomaPay
 
+**Live site:** https://naomi448.github.io/privacy-xray-anomapay/
+**Code:** https://github.com/naomi448/privacy-xray-anomapay
+
 **See exactly who sees what in a shielded payment on BNB Chain.**
 
 Built for the BNB Chain Privacy Hackathon, AnomaPay track: *"Use AnomaPay to make

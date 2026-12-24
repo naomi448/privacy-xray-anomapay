@@ -26,15 +26,16 @@ to use the official SDK).
 
 ## Not done — needs Yan
 
-- [ ] Public GitHub repo + deploy: Yan approved "Gas push repo + deploy
-      website" 24 Dec 2026. Vite `base: "./"` set, test 16/16 + build re-verified,
-      and `.github/workflows/deploy.yml` added (npm ci → test → build →
-      GitHub Pages with automatic enablement). BLOCKER: neither the Muse
-      GitHub App nor Yan's fine-grained PAT may create a repository
-      (both returned 403 on 24 Dec 2026). Yan must create the empty public
-      repo `naomi448/privacy-xray-anomapay` himself (github.com/new, no
-      README/.gitignore/license), then Muse pushes `main`; the workflow
-      deploys to https://naomi448.github.io/privacy-xray-anomapay/
+- [x] Public GitHub repo + deploy (24 Dec 2026): repo
+      https://github.com/naomi448/privacy-xray-anomapay (17/18 source files on
+      `main`; only `.github/workflows/deploy.yml` is missing because Yan's PAT
+      lacks the Workflows write permission — tree creation including that path
+      returns 403, while all other paths push fine). Website live at
+      https://naomi448.github.io/privacy-xray-anomapay/ via the `gh-pages`
+      branch (static build pushed directly, Pages status `built`); index, JS,
+      CSS and WASM assets verified HTTP 200 (`application/wasm` for the SDK
+      asset). Redeploy = rebuild + push `dist/` to `gh-pages` the same way, or
+      add Workflows permission to the PAT and push the workflow file.
 - [ ] Silent captioned video pitch
 - [ ] Public X post introducing the product (exact text needs Yan's approval;
       no X OAuth connect)
